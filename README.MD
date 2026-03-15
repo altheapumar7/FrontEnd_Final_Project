@@ -5,7 +5,7 @@ Built as a final requirement for IT15/L — Integrative Programming.
 
 ## Setup Instructions
 ```bash
-cd react-frontend
+cd front-end
 npm install
 npm start
 ```
