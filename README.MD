@@ -1,26 +1,19 @@
-# 🎨 Student Management System - Frontend (IT15/L Final Project)
+# Student Management System - Frontend
 
-This is the React-based frontend application for the Student Management System. It provides a dynamic user interface for managing student records and visualizing dashboard analytics.
+React + Vite frontend for the Student Management System.
+Built as a final requirement for IT15/L — Integrative Programming.
 
-## 🚀 Key Features
-* **Interactive Dashboard**: Visual representations of enrollment data and course distribution using Recharts.
-* **Student & Course Management**: Clean and responsive CRUD interfaces.
-* **Weather Widget**: Real-time 5-day weather forecast integration.
-* **State Management**: Efficient data fetching and handling using Axios.
+## Setup Instructions
+```bash
+cd react-frontend
+npm install
+npm start
+```
 
-## 🛠️ Tech Stack
-* **Framework**: React.js (Vite)
-* **Styling**: Tailwind CSS
-* **Icons**: Lucide-React
-* **Charts**: Recharts
-* **API Client**: Axios
-
----
-
-## ⚙️ Setup Instructions
-
-### Frontend Setup (React)
-
-1. **Navigate to the folder:**
-   ```bash
-   cd front-end
+## Built With
+- React ^18.2.0
+- Vite ^5.x
+- React Router DOM ^6.x
+- Axios ^1.x
+- Recharts ^2.x
+- Lucide React ^0.383.0
